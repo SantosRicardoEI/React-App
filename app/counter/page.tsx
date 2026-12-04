@@ -1,7 +1,9 @@
 import React from 'react'
+import Contador from "@/components/Contador/Contador"
 
-export default function page() {
+
+export default function ContadorPage() {
   return (
-    <div>-------------------- TODO --------------------</div>
+    <Contador/>
   )
 }
