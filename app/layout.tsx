@@ -31,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/sobre">Sobre</Link>
           <Link href="/caracteristicas">Características</Link>
           <Link href="/tecnologias">Tecnologias</Link>
+          <Link href="/counter">Counter</Link>
         </header>
 
         <main className="bg-blue-200 p-5 rounded-2xl max-w-2xl min-h-[70vh]">
